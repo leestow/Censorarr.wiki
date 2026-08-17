@@ -104,7 +104,7 @@ Once detection looks correct, enable Apply mode.
 
 ## 7. Optional: add the GPU Worker
 
-See [[Transcription-and-GPU-Worker|Transcription & GPU Worker]].
+See [Transcription & GPU Worker](https://github.com/leestow/Censorarr/wiki/Transcription-and-GPU-Worker).
 
 ## 8. Run the self-test
 

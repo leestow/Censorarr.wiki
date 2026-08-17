@@ -1,20 +1,20 @@
 **Censorarr Wiki**
 
-- [[Home|Home]]
-- [[Quick-Start|Quick Start]]
-- [[Synology-Container-Manager|Synology Container Manager]]
-- [[Docker-Linux|Docker / Linux]]
-- [[Setup-Wizard|Setup Wizard]]
-- [[Media-Folders-and-Permissions|Media & Permissions]]
-- [[Transcription-and-GPU-Worker|Transcription & GPU Worker]]
-- [[Plex-Integration|Plex]]
-- [[Radarr-and-Sonarr|Radarr & Sonarr]]
-- [[Bazarr-and-Subtitles|Bazarr & Subtitles]]
-- [[Profanity-and-Detection|Profanity & Detection]]
-- [[Clean-Audio-Review-and-Safety|CLEAN Audio & Safety]]
-- [[Scheduling-and-Notifications|Scheduling & Notifications]]
-- [[Updating|Updating]]
-- [[Troubleshooting|Troubleshooting]]
-- [[Configuration-Reference|Configuration Reference]]
-- [[Security-and-Secrets|Security & Secrets]]
-- [[Publishing-to-GitHub-Wiki|Publish to Wiki Tab]]
+- [Home](https://github.com/leestow/Censorarr/wiki/Home)
+- [Quick Start](https://github.com/leestow/Censorarr/wiki/Quick-Start)
+- [Synology Container Manager](https://github.com/leestow/Censorarr/wiki/Synology-Container-Manager)
+- [Docker / Linux](https://github.com/leestow/Censorarr/wiki/Docker-Linux)
+- [Setup Wizard](https://github.com/leestow/Censorarr/wiki/Setup-Wizard)
+- [Media & Permissions](https://github.com/leestow/Censorarr/wiki/Media-Folders-and-Permissions)
+- [Transcription & GPU Worker](https://github.com/leestow/Censorarr/wiki/Transcription-and-GPU-Worker)
+- [Plex](https://github.com/leestow/Censorarr/wiki/Plex-Integration)
+- [Radarr & Sonarr](https://github.com/leestow/Censorarr/wiki/Radarr-and-Sonarr)
+- [Bazarr & Subtitles](https://github.com/leestow/Censorarr/wiki/Bazarr-and-Subtitles)
+- [Profanity & Detection](https://github.com/leestow/Censorarr/wiki/Profanity-and-Detection)
+- [CLEAN Audio & Safety](https://github.com/leestow/Censorarr/wiki/Clean-Audio-Review-and-Safety)
+- [Scheduling & Notifications](https://github.com/leestow/Censorarr/wiki/Scheduling-and-Notifications)
+- [Updating](https://github.com/leestow/Censorarr/wiki/Updating)
+- [Troubleshooting](https://github.com/leestow/Censorarr/wiki/Troubleshooting)
+- [Configuration Reference](https://github.com/leestow/Censorarr/wiki/Configuration-Reference)
+- [Security & Secrets](https://github.com/leestow/Censorarr/wiki/Security-and-Secrets)
+- [Publish to Wiki Tab](https://github.com/leestow/Censorarr/wiki/Publishing-to-GitHub-Wiki)

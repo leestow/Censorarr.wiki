@@ -2,9 +2,9 @@
 
 Fresh installations stay idle until the Setup Wizard is completed.
 
-You can reopen it later from **Settings â†’ Setup Wizard**.
+You can reopen it later from **Settings → Setup Wizard**.
 
-## Step 1 â€” Media folders and mode
+## Step 1 — Media folders and mode
 
 Typical container paths:
 
@@ -17,7 +17,7 @@ Start with **Dry Run** enabled.
 
 Dry Run still needs read permission to the source media because Censorarr must inspect, extract audio, and transcribe it.
 
-## Step 2 â€” Transcription backend
+## Step 2 — Transcription backend
 
 Choose one:
 
@@ -41,9 +41,9 @@ You need:
 
 Uses the GPU Worker with local CPU fallback when configured.
 
-See [[Transcription-and-GPU-Worker|Transcription & GPU Worker]].
+See [Transcription & GPU Worker](https://github.com/leestow/Censorarr/wiki/Transcription-and-GPU-Worker).
 
-## Step 3 â€” Plex (optional)
+## Step 3 — Plex (optional)
 
 Skip this if you do not need Plex-specific features.
 
@@ -53,18 +53,18 @@ Plex can add:
 - playback-aware start gating
 - library refresh after processing
 
-See [[Plex-Integration|Plex Integration]].
+See [Plex Integration](https://github.com/leestow/Censorarr/wiki/Plex-Integration).
 
-## Step 4 â€” Radarr and Sonarr (optional)
+## Step 4 — Radarr and Sonarr (optional)
 
 These are metadata integrations. They are **not required** for scanning or processing media.
 
 - Radarr enriches Movies
 - Sonarr enriches TV Shows
 
-See [[Radarr-and-Sonarr|Radarr & Sonarr]].
+See [Radarr & Sonarr](https://github.com/leestow/Censorarr/wiki/Radarr-and-Sonarr).
 
-## Step 5 â€” Subtitle Assist / Bazarr
+## Step 5 — Subtitle Assist / Bazarr
 
 Subtitle Assist can use:
 
@@ -74,9 +74,9 @@ Subtitle Assist can use:
 
 Bazarr is not required.
 
-See [[Bazarr-and-Subtitles|Bazarr & Subtitle Assist]].
+See [Bazarr & Subtitle Assist](https://github.com/leestow/Censorarr/wiki/Bazarr-and-Subtitles).
 
-## Step 6 â€” Review
+## Step 6 — Review
 
 Verify:
 

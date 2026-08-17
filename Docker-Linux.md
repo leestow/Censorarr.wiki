@@ -99,4 +99,4 @@ git pull
 docker compose up -d --build
 ```
 
-See [[Updating|Updating]] for more detail.
+See [Updating](https://github.com/leestow/Censorarr/wiki/Updating) for more detail.

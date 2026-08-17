@@ -81,4 +81,4 @@ Store the SMTP password through the GUI when possible.
 
 ## Keep notification secrets out of Git
 
-See [[Security-and-Secrets|Security & Secrets]].
+See [Security & Secrets](https://github.com/leestow/Censorarr/wiki/Security-and-Secrets).

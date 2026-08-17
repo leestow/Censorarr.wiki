@@ -27,22 +27,22 @@ Censorarr works without Plex, Radarr, Sonarr, or Bazarr. Without Radarr/Sonarr, 
 
 ## Recommended reading order
 
-1. [[Quick-Start|Quick Start]]
-2. [[Synology-Container-Manager|Synology Container Manager]] **or** [[Docker-Linux|Docker / Linux Installation]]
-3. [[Setup-Wizard|First-Run Setup Wizard]]
-4. [[Media-Folders-and-Permissions|Media Folders & Permissions]]
-5. [[Transcription-and-GPU-Worker|Transcription & GPU Worker]]
+1. [Quick Start](https://github.com/leestow/Censorarr/wiki/Quick-Start)
+2. [Synology Container Manager](https://github.com/leestow/Censorarr/wiki/Synology-Container-Manager) **or** [Docker / Linux Installation](https://github.com/leestow/Censorarr/wiki/Docker-Linux)
+3. [First-Run Setup Wizard](https://github.com/leestow/Censorarr/wiki/Setup-Wizard)
+4. [Media Folders & Permissions](https://github.com/leestow/Censorarr/wiki/Media-Folders-and-Permissions)
+5. [Transcription & GPU Worker](https://github.com/leestow/Censorarr/wiki/Transcription-and-GPU-Worker)
 6. Optional integrations:
-   - [[Plex-Integration|Plex]]
-   - [[Radarr-and-Sonarr|Radarr & Sonarr]]
-   - [[Bazarr-and-Subtitles|Bazarr & Subtitle Assist]]
-7. [[Profanity-and-Detection|Profanity & Detection]]
-8. [[Clean-Audio-Review-and-Safety|CLEAN Audio, Review & Safety]]
-9. [[Scheduling-and-Notifications|Scheduling & Notifications]]
-10. [[Updating|Updating]]
-11. [[Troubleshooting|Troubleshooting]]
-12. [[Configuration-Reference|Configuration Reference]]
-13. [[Security-and-Secrets|Security & Secrets]]
+   - [Plex](https://github.com/leestow/Censorarr/wiki/Plex-Integration)
+   - [Radarr & Sonarr](https://github.com/leestow/Censorarr/wiki/Radarr-and-Sonarr)
+   - [Bazarr & Subtitle Assist](https://github.com/leestow/Censorarr/wiki/Bazarr-and-Subtitles)
+7. [Profanity & Detection](https://github.com/leestow/Censorarr/wiki/Profanity-and-Detection)
+8. [CLEAN Audio, Review & Safety](https://github.com/leestow/Censorarr/wiki/Clean-Audio-Review-and-Safety)
+9. [Scheduling & Notifications](https://github.com/leestow/Censorarr/wiki/Scheduling-and-Notifications)
+10. [Updating](https://github.com/leestow/Censorarr/wiki/Updating)
+11. [Troubleshooting](https://github.com/leestow/Censorarr/wiki/Troubleshooting)
+12. [Configuration Reference](https://github.com/leestow/Censorarr/wiki/Configuration-Reference)
+13. [Security & Secrets](https://github.com/leestow/Censorarr/wiki/Security-and-Secrets)
 
 ## Strong recommendation for a new install
 

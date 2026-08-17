@@ -93,7 +93,7 @@ then legacy config value
 
 So a stale GUI token can override `ASR_WORKER_TOKEN`.
 
-See [[Security-and-Secrets|Security & Secrets]].
+See [Security & Secrets](https://github.com/leestow/Censorarr/wiki/Security-and-Secrets).
 
 ## GPU Worker cannot be reached
 
