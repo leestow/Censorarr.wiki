@@ -99,4 +99,4 @@ git pull
 docker compose up -d --build
 ```
 
-See [Updating](Updating) for more detail.
+See [[Updating|Updating]] for more detail.

@@ -82,8 +82,8 @@ Token: exactly the same token used by the worker
 
 Backend choices:
 
-- `remote` — remote worker only
-- `auto` — remote worker with local CPU fallback
+- `remote` â€” remote worker only
+- `auto` â€” remote worker with local CPU fallback
 
 ## Token protocol
 

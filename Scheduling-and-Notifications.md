@@ -81,4 +81,4 @@ Store the SMTP password through the GUI when possible.
 
 ## Keep notification secrets out of Git
 
-See [Security & Secrets](Security-and-Secrets).
+See [[Security-and-Secrets|Security & Secrets]].

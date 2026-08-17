@@ -1,20 +1,20 @@
 **Censorarr Wiki**
 
-- [Home](Home)
-- [Quick Start](Quick-Start)
-- [Synology Container Manager](Synology-Container-Manager)
-- [Docker / Linux](Docker-Linux)
-- [Setup Wizard](Setup-Wizard)
-- [Media & Permissions](Media-Folders-and-Permissions)
-- [Transcription & GPU Worker](Transcription-and-GPU-Worker)
-- [Plex](Plex-Integration)
-- [Radarr & Sonarr](Radarr-and-Sonarr)
-- [Bazarr & Subtitles](Bazarr-and-Subtitles)
-- [Profanity & Detection](Profanity-and-Detection)
-- [CLEAN Audio & Safety](Clean-Audio-Review-and-Safety)
-- [Scheduling & Notifications](Scheduling-and-Notifications)
-- [Updating](Updating)
-- [Troubleshooting](Troubleshooting)
-- [Configuration Reference](Configuration-Reference)
-- [Security & Secrets](Security-and-Secrets)
-- [Publish to Wiki Tab](Publishing-to-GitHub-Wiki)
+- [[Home|Home]]
+- [[Quick-Start|Quick Start]]
+- [[Synology-Container-Manager|Synology Container Manager]]
+- [[Docker-Linux|Docker / Linux]]
+- [[Setup-Wizard|Setup Wizard]]
+- [[Media-Folders-and-Permissions|Media & Permissions]]
+- [[Transcription-and-GPU-Worker|Transcription & GPU Worker]]
+- [[Plex-Integration|Plex]]
+- [[Radarr-and-Sonarr|Radarr & Sonarr]]
+- [[Bazarr-and-Subtitles|Bazarr & Subtitles]]
+- [[Profanity-and-Detection|Profanity & Detection]]
+- [[Clean-Audio-Review-and-Safety|CLEAN Audio & Safety]]
+- [[Scheduling-and-Notifications|Scheduling & Notifications]]
+- [[Updating|Updating]]
+- [[Troubleshooting|Troubleshooting]]
+- [[Configuration-Reference|Configuration Reference]]
+- [[Security-and-Secrets|Security & Secrets]]
+- [[Publishing-to-GitHub-Wiki|Publish to Wiki Tab]]

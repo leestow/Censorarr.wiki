@@ -8,13 +8,13 @@ Example:
 
 ```text
 /volume1/docker/censorarr/
-├── app/
-├── config/
-├── work/
-├── docker-compose.yml
-├── Dockerfile
-├── config.example.yaml
-└── ...
+â”œâ”€â”€ app/
+â”œâ”€â”€ config/
+â”œâ”€â”€ work/
+â”œâ”€â”€ docker-compose.yml
+â”œâ”€â”€ Dockerfile
+â”œâ”€â”€ config.example.yaml
+â””â”€â”€ ...
 ```
 
 The repository contains `.gitkeep` files so `config/` and `work/` exist after cloning/extracting.
@@ -162,7 +162,7 @@ If logs show:
 Permission denied
 ```
 
-see [Media Folders & Permissions](Media-Folders-and-Permissions).
+see [[Media-Folders-and-Permissions|Media Folders & Permissions]].
 
 Do **not** assume a visible folder means the configured PUID can read the actual media files. DSM ACLs can differ by folder/file.
 

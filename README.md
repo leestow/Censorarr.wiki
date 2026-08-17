@@ -2,6 +2,6 @@
 
 This folder contains the canonical Censorarr wiki/documentation pages.
 
-Start with [Home](Home).
+Start with [[Home|Home]].
 
-The pages are written so they can also be published to GitHub's separate Wiki repository. See [Publishing These Pages to the GitHub Wiki Tab](Publishing-to-GitHub-Wiki).
+The pages are written so they can also be published to GitHub's separate Wiki repository. See [[Publishing-to-GitHub-Wiki|Publishing These Pages to the GitHub Wiki Tab]].
