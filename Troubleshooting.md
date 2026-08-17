@@ -204,6 +204,6 @@ This is useful after upgrades and before reporting a reproducible application bu
 <!-- CENSORARR-WIKI-FAILURES-SCREENSHOT -->
 ## Failure Center
 
-The **Activity â†’ Failures** page collects items that need attention and provides Retry and Details actions.
+The **Activity → Failures** page collects items that need attention and provides Retry and Details actions.
 
 ![Censorarr Failure Center](https://raw.githubusercontent.com/leestow/Censorarr/main/docs/screenshots/failures.jpg)
