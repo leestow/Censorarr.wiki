@@ -2,13 +2,21 @@
 
 **Applies to Censorarr 1.6.5**
 
-Censorarr is a self-hosted clean-audio manager for movies and TV shows. It scans mounted media, transcribes dialogue, detects configured profanity, and can add a separate **English - CLEAN** audio track while preserving the original audio streams.
+Censorarr is a self-hosted clean-audio manager for movies and TV shows. It scans media, transcribes dialogue, detects configured profanity, and can add a separate **English - CLEAN** audio track while preserving the original audio streams.
+
+## Installation options
+
+Choose the guide for your platform:
+
+- **[Windows Installation](https://github.com/leestow/Censorarr/wiki/Windows-Installation)** — native Windows 11 x64 installer, no Docker required.
+- **[Synology Container Manager](https://github.com/leestow/Censorarr/wiki/Synology-Container-Manager)** — recommended Synology deployment.
+- **[Docker / Linux Installation](https://github.com/leestow/Censorarr/wiki/Docker-Linux)** — standard Docker deployment.
 
 ## What you actually need
 
 Only two things are required:
 
-1. A Movies and/or TV Shows folder mounted into the Censorarr container.
+1. A Movies and/or TV Shows folder available to Censorarr.
 2. A transcription backend:
    - local CPU, or
    - the optional Censorarr GPU Worker on another NVIDIA-equipped host.
@@ -23,12 +31,35 @@ Everything else is optional.
 | Bazarr | No | Automatic subtitle acquisition |
 | GPU Worker | No | NVIDIA-accelerated Whisper transcription |
 
-Censorarr works without Plex, Radarr, Sonarr, or Bazarr. Without Radarr/Sonarr, the Media pages fall back to the mounted folders.
+Censorarr works without Plex, Radarr, Sonarr, or Bazarr. Without Radarr/Sonarr, the Media pages fall back to the configured media folders.
+
+## Interface tour
+
+### Dashboard
+
+The Dashboard shows current processing, queue status, GPU-worker progress, system information, and live logs.
+
+![Censorarr dashboard](https://raw.githubusercontent.com/leestow/Censorarr/main/docs/screenshots/dashboard.jpg)
+
+### Movies library
+
+The Movies page shows posters, metadata, quality, and each movie's current Censorarr status.
+
+![Censorarr Movies library](https://raw.githubusercontent.com/leestow/Censorarr/main/docs/screenshots/movies-library.jpg)
+
+### Movie details
+
+Open a movie for a detailed view of its file, metadata, CLEAN conversion status, and processing controls.
+
+![Censorarr movie details](https://raw.githubusercontent.com/leestow/Censorarr/main/docs/screenshots/movie-details.jpg)
 
 ## Recommended reading order
 
 1. [Quick Start](https://github.com/leestow/Censorarr/wiki/Quick-Start)
-2. [Synology Container Manager](https://github.com/leestow/Censorarr/wiki/Synology-Container-Manager) **or** [Docker / Linux Installation](https://github.com/leestow/Censorarr/wiki/Docker-Linux)
+2. Pick your installation guide:
+   - [Windows Installation](https://github.com/leestow/Censorarr/wiki/Windows-Installation)
+   - [Synology Container Manager](https://github.com/leestow/Censorarr/wiki/Synology-Container-Manager)
+   - [Docker / Linux Installation](https://github.com/leestow/Censorarr/wiki/Docker-Linux)
 3. [First-Run Setup Wizard](https://github.com/leestow/Censorarr/wiki/Setup-Wizard)
 4. [Media Folders & Permissions](https://github.com/leestow/Censorarr/wiki/Media-Folders-and-Permissions)
 5. [Transcription & GPU Worker](https://github.com/leestow/Censorarr/wiki/Transcription-and-GPU-Worker)
@@ -48,7 +79,7 @@ Censorarr works without Plex, Radarr, Sonarr, or Bazarr. Without Radarr/Sonarr, 
 
 Start with:
 
-- a small test folder,
+- a small test folder or small media set,
 - **Dry Run** enabled,
 - local CPU first if you want to validate the main install before adding the GPU Worker,
 - optional integrations disabled until the core scan works.
@@ -58,24 +89,3 @@ Once Censorarr can see and analyze your test files correctly, add integrations o
 ## Important safety note
 
 No speech-recognition or subtitle system can guarantee 100% profanity recall. Censorarr writes temporary output, validates it, and only then replaces the original pathname, but you should still keep backups of important media and test your settings before using Apply mode across a full library.
-
-<!-- CENSORARR-WIKI-SCREENSHOTS -->
-## Censorarr interface
-
-### Dashboard
-
-The Dashboard shows current processing, queue status, GPU-worker progress, system information, and live logs.
-
-![Censorarr dashboard](https://raw.githubusercontent.com/leestow/Censorarr/main/docs/screenshots/dashboard.jpg)
-
-### Movies library
-
-The Movies page shows posters, metadata, quality, and each movie's current Censorarr status.
-
-![Censorarr Movies library](https://raw.githubusercontent.com/leestow/Censorarr/main/docs/screenshots/movies-library.jpg)
-
-### Movie details
-
-Open a movie for a detailed view of its file, metadata, CLEAN conversion status, and processing controls.
-
-![Censorarr movie details](https://raw.githubusercontent.com/leestow/Censorarr/main/docs/screenshots/movie-details.jpg)
