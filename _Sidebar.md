@@ -17,4 +17,3 @@
 - [Troubleshooting](https://github.com/leestow/Censorarr/wiki/Troubleshooting)
 - [Configuration Reference](https://github.com/leestow/Censorarr/wiki/Configuration-Reference)
 - [Security & Secrets](https://github.com/leestow/Censorarr/wiki/Security-and-Secrets)
-- [Publish to Wiki Tab](https://github.com/leestow/Censorarr/wiki/Publishing-to-GitHub-Wiki)
