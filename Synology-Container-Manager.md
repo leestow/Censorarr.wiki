@@ -162,7 +162,7 @@ If logs show:
 Permission denied
 ```
 
-see [Media Folders & Permissions](Media-Folders-and-Permissions.md).
+see [Media Folders & Permissions](Media-Folders-and-Permissions).
 
 Do **not** assume a visible folder means the configured PUID can read the actual media files. DSM ACLs can differ by folder/file.
 

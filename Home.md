@@ -27,22 +27,22 @@ Censorarr works without Plex, Radarr, Sonarr, or Bazarr. Without Radarr/Sonarr, 
 
 ## Recommended reading order
 
-1. [Quick Start](Quick-Start.md)
-2. [Synology Container Manager](Synology-Container-Manager.md) **or** [Docker / Linux Installation](Docker-Linux.md)
-3. [First-Run Setup Wizard](Setup-Wizard.md)
-4. [Media Folders & Permissions](Media-Folders-and-Permissions.md)
-5. [Transcription & GPU Worker](Transcription-and-GPU-Worker.md)
+1. [Quick Start](Quick-Start)
+2. [Synology Container Manager](Synology-Container-Manager) **or** [Docker / Linux Installation](Docker-Linux)
+3. [First-Run Setup Wizard](Setup-Wizard)
+4. [Media Folders & Permissions](Media-Folders-and-Permissions)
+5. [Transcription & GPU Worker](Transcription-and-GPU-Worker)
 6. Optional integrations:
-   - [Plex](Plex-Integration.md)
-   - [Radarr & Sonarr](Radarr-and-Sonarr.md)
-   - [Bazarr & Subtitle Assist](Bazarr-and-Subtitles.md)
-7. [Profanity & Detection](Profanity-and-Detection.md)
-8. [CLEAN Audio, Review & Safety](Clean-Audio-Review-and-Safety.md)
-9. [Scheduling & Notifications](Scheduling-and-Notifications.md)
-10. [Updating](Updating.md)
-11. [Troubleshooting](Troubleshooting.md)
-12. [Configuration Reference](Configuration-Reference.md)
-13. [Security & Secrets](Security-and-Secrets.md)
+   - [Plex](Plex-Integration)
+   - [Radarr & Sonarr](Radarr-and-Sonarr)
+   - [Bazarr & Subtitle Assist](Bazarr-and-Subtitles)
+7. [Profanity & Detection](Profanity-and-Detection)
+8. [CLEAN Audio, Review & Safety](Clean-Audio-Review-and-Safety)
+9. [Scheduling & Notifications](Scheduling-and-Notifications)
+10. [Updating](Updating)
+11. [Troubleshooting](Troubleshooting)
+12. [Configuration Reference](Configuration-Reference)
+13. [Security & Secrets](Security-and-Secrets)
 
 ## Strong recommendation for a new install
 

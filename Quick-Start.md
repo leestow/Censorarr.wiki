@@ -104,7 +104,7 @@ Once detection looks correct, enable Apply mode.
 
 ## 7. Optional: add the GPU Worker
 
-See [Transcription & GPU Worker](Transcription-and-GPU-Worker.md).
+See [Transcription & GPU Worker](Transcription-and-GPU-Worker).
 
 ## 8. Run the self-test
 

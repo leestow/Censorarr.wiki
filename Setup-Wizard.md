@@ -41,7 +41,7 @@ You need:
 
 Uses the GPU Worker with local CPU fallback when configured.
 
-See [Transcription & GPU Worker](Transcription-and-GPU-Worker.md).
+See [Transcription & GPU Worker](Transcription-and-GPU-Worker).
 
 ## Step 3 — Plex (optional)
 
@@ -53,7 +53,7 @@ Plex can add:
 - playback-aware start gating
 - library refresh after processing
 
-See [Plex Integration](Plex-Integration.md).
+See [Plex Integration](Plex-Integration).
 
 ## Step 4 — Radarr and Sonarr (optional)
 
@@ -62,7 +62,7 @@ These are metadata integrations. They are **not required** for scanning or proce
 - Radarr enriches Movies
 - Sonarr enriches TV Shows
 
-See [Radarr & Sonarr](Radarr-and-Sonarr.md).
+See [Radarr & Sonarr](Radarr-and-Sonarr).
 
 ## Step 5 — Subtitle Assist / Bazarr
 
@@ -74,7 +74,7 @@ Subtitle Assist can use:
 
 Bazarr is not required.
 
-See [Bazarr & Subtitle Assist](Bazarr-and-Subtitles.md).
+See [Bazarr & Subtitle Assist](Bazarr-and-Subtitles).
 
 ## Step 6 — Review
 
