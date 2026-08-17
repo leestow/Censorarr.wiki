@@ -9,6 +9,7 @@ Censorarr is a self-hosted clean-audio manager for movies and TV shows. It scans
 Choose the guide for your platform:
 
 - **[Windows Installation](https://github.com/leestow/Censorarr/wiki/Windows-Installation)** — native Windows 11 x64 installer, no Docker required.
+- **[Native Linux Installation](https://github.com/leestow/Censorarr/wiki/Linux-Installation)** — Debian/Ubuntu-family x86_64 `.deb`, no Docker required.
 - **[Synology Container Manager](https://github.com/leestow/Censorarr/wiki/Synology-Container-Manager)** — recommended Synology deployment.
 - **[Docker / Linux Installation](https://github.com/leestow/Censorarr/wiki/Docker-Linux)** — standard Docker deployment.
 
@@ -58,6 +59,7 @@ Open a movie for a detailed view of its file, metadata, CLEAN conversion status,
 1. [Quick Start](https://github.com/leestow/Censorarr/wiki/Quick-Start)
 2. Pick your installation guide:
    - [Windows Installation](https://github.com/leestow/Censorarr/wiki/Windows-Installation)
+   - [Native Linux Installation](https://github.com/leestow/Censorarr/wiki/Linux-Installation)
    - [Synology Container Manager](https://github.com/leestow/Censorarr/wiki/Synology-Container-Manager)
    - [Docker / Linux Installation](https://github.com/leestow/Censorarr/wiki/Docker-Linux)
 3. [First-Run Setup Wizard](https://github.com/leestow/Censorarr/wiki/Setup-Wizard)
