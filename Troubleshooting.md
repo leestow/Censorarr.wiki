@@ -200,3 +200,10 @@ docker exec -it censorarr python /app/selftest.py
 ```
 
 This is useful after upgrades and before reporting a reproducible application bug.
+
+<!-- CENSORARR-WIKI-FAILURES-SCREENSHOT -->
+## Failure Center
+
+The **Activity â†’ Failures** page collects items that need attention and provides Retry and Details actions.
+
+![Censorarr Failure Center](https://raw.githubusercontent.com/leestow/Censorarr/main/docs/screenshots/failures.jpg)

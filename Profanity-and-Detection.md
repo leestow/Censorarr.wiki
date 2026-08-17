@@ -90,3 +90,10 @@ Keep `/config` persistent across updates.
 ## Accuracy expectations
 
 No ASR system can guarantee perfect detection. Use Dry Run and Review Mode on representative media before applying settings across an entire library.
+
+<!-- CENSORARR-WIKI-DICTIONARY-SCREENSHOT -->
+## Dictionary interface
+
+The Dictionary page lets you review built-in and custom detection patterns, severity levels, detection scope, and permanent exceptions.
+
+![Censorarr Dictionary](https://raw.githubusercontent.com/leestow/Censorarr/main/docs/screenshots/dictionary.jpg)

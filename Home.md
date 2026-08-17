@@ -58,3 +58,24 @@ Once Censorarr can see and analyze your test files correctly, add integrations o
 ## Important safety note
 
 No speech-recognition or subtitle system can guarantee 100% profanity recall. Censorarr writes temporary output, validates it, and only then replaces the original pathname, but you should still keep backups of important media and test your settings before using Apply mode across a full library.
+
+<!-- CENSORARR-WIKI-SCREENSHOTS -->
+## Censorarr interface
+
+### Dashboard
+
+The Dashboard shows current processing, queue status, GPU-worker progress, system information, and live logs.
+
+![Censorarr dashboard](https://raw.githubusercontent.com/leestow/Censorarr/main/docs/screenshots/dashboard.jpg)
+
+### Movies library
+
+The Movies page shows posters, metadata, quality, and each movie's current Censorarr status.
+
+![Censorarr Movies library](https://raw.githubusercontent.com/leestow/Censorarr/main/docs/screenshots/movies-library.jpg)
+
+### Movie details
+
+Open a movie for a detailed view of its file, metadata, CLEAN conversion status, and processing controls.
+
+![Censorarr movie details](https://raw.githubusercontent.com/leestow/Censorarr/main/docs/screenshots/movie-details.jpg)

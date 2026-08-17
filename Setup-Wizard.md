@@ -99,3 +99,10 @@ For troubleshooting, do not enable everything at once.
 6. Add Radarr/Sonarr
 7. Add Bazarr
 8. Switch to Apply after testing
+
+<!-- CENSORARR-WIKI-SETUP-SCREENSHOT -->
+## Setup Wizard interface
+
+The first-run wizard walks through required media/transcription settings and optional integrations step by step.
+
+![Censorarr Setup Wizard](https://raw.githubusercontent.com/leestow/Censorarr/main/docs/screenshots/setup-wizard.jpg)
