@@ -71,11 +71,12 @@ Open a movie for a detailed view of its file, metadata, CLEAN conversion status,
    - [Bazarr & Subtitle Assist](https://github.com/leestow/Censorarr/wiki/Bazarr-and-Subtitles)
 7. [Profanity & Detection](https://github.com/leestow/Censorarr/wiki/Profanity-and-Detection)
 8. [CLEAN Audio, Review & Safety](https://github.com/leestow/Censorarr/wiki/Clean-Audio-Review-and-Safety)
-9. [Scheduling & Notifications](https://github.com/leestow/Censorarr/wiki/Scheduling-and-Notifications)
-10. [Updating](https://github.com/leestow/Censorarr/wiki/Updating)
-11. [Troubleshooting](https://github.com/leestow/Censorarr/wiki/Troubleshooting)
-12. [Configuration Reference](https://github.com/leestow/Censorarr/wiki/Configuration-Reference)
-13. [Security & Secrets](https://github.com/leestow/Censorarr/wiki/Security-and-Secrets)
+9. [CLEAN Subtitles](https://github.com/leestow/Censorarr/wiki/Clean-Subtitles) (optional)
+10. [Scheduling & Notifications](https://github.com/leestow/Censorarr/wiki/Scheduling-and-Notifications)
+11. [Updating](https://github.com/leestow/Censorarr/wiki/Updating)
+12. [Troubleshooting](https://github.com/leestow/Censorarr/wiki/Troubleshooting)
+13. [Configuration Reference](https://github.com/leestow/Censorarr/wiki/Configuration-Reference)
+14. [Security & Secrets](https://github.com/leestow/Censorarr/wiki/Security-and-Secrets)
 
 ## Strong recommendation for a new install
 
